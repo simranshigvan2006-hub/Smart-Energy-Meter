@@ -60,17 +60,15 @@ ESP32:
 
 Circuit Diagram:
 
-![Circuit Schematic]
+![Circuit Schematic](https://raw.githubusercontent.com/simranshigvan2006-hub/Smart-Energy-Meter/main/design_reference_schematic.jpeg)
 
-(design_reference_schematic.jpeg)
 
 The circuit schematic included in this repository is a software-based design reference prepared during the project. The actual physical prototype was assembled separately.
 
 IoT Monitoring:
 
-![Blynk Dashboard]
+![Blynk Dashboard](https://raw.githubusercontent.com/simranshigvan2006-hub/Smart-Energy-Meter/main/energy_monitor_dashboard.jpeg)
 
-(energy_monitor_dashboard.jpeg)
 
 The Blynk mobile application is used to monitor:
 - Voltage
@@ -89,7 +87,6 @@ Future Scope:
 
 ## Hardware Prototype
 
-![Smart Energy Meter Hardware]
+![Smart Energy Meter Hardware](https://raw.githubusercontent.com/simranshigvan2006-hub/Smart-Energy-Meter/main/hardware_Prototype.jpeg)
 
-(hardware_Prototype.jpeg)
 
