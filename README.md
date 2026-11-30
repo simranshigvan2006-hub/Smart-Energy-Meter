@@ -87,6 +87,12 @@ Future Scope:
 
 ## Hardware Prototype
 
-![Smart Energy Meter Hardware](https://raw.githubusercontent.com/simranshigvan2006-hub/Smart-Energy-Meter/main/hardware_Prototype.jpeg)
+1.Hardware Setup connected to laptop and mobile
+
+![Hardware Setup](https://raw.githubusercontent.com/simranshigvan2006-hub/Smart-Energy-Meter/main/hardware_Prototype.jpeg)
+
+2.Smart Energy Meter Hardware
+
+![Hardware Portotype](https://raw.githubusercontent.com/simranshigvan2006-hub/Smart-Energy-Meter/main/image.png)
 
 
