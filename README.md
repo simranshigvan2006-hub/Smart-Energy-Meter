@@ -59,9 +59,13 @@ ESP32:
 - Updates voltage, current and power values on the mobile dashboard.
 
 Circuit Diagram:
+![Circuit Schematic]
+(design_reference_schematic.jpeg)
 The circuit schematic included in this repository is a software-based design reference prepared during the project. The actual physical prototype was assembled separately.
 
 IoT Monitoring:
+![Blynk Dashboard]
+(energy_monitor_dashboard.jpeg)
 The Blynk mobile application is used to monitor:
 - Voltage
 - Current
@@ -76,3 +80,8 @@ Future Scope:
 - PCB development and compact enclosure design.
 - Enhanced energy monitoring and reporting.
 - Further improvements to anomaly detection.
+
+## Hardware Prototype
+![Smart Energy Meter Hardware]
+(hardware_Prototype.jpeg)
+
